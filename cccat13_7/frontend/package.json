@@ -12,7 +12,7 @@
   "dependencies": {
     "@vue/test-utils": "^2.4.1",
     "axios": "^1.20.0",
-    "happy-dom": "^12.1.6",
+    "happy-dom": "^21.0.4",
     "vitest": "^0.34.5",
     "vue": "^3.3.4"
   },
